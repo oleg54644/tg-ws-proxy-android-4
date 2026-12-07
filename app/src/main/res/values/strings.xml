@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TG WS Proxy</string>
+    <string name="settings">Settings</string>
+
+    <string name="status_running">Running — %1$s:%2$d</string>
+    <string name="status_stopped">Stopped</string>
+    <string name="btn_start">Start</string>
+    <string name="btn_stop">Stop</string>
+    <string name="start_error">Could not start: %1$s</string>
+
+    <string name="link_title">Telegram link</string>
+    <string name="btn_open_tg">Open in Telegram</string>
+    <string name="btn_copy">Copy link</string>
+    <string name="copied">Copied</string>
+    <string name="tg_not_found">Telegram is not installed</string>
+    <string name="start_first">Start the proxy first, then confirm the connection in Telegram</string>
+    <string name="manual_hint">Manual setup: Telegram → Settings → Data and Storage → Proxy → Add proxy → MTProto. Server 127.0.0.1, the port and secret from the link above (everything after secret=).</string>
+    <string name="lan_hint">For other devices on the network: server %1$s, port %2$d, secret dd%3$s</string>
+
+    <string name="battery_btn">Allow background work (disable battery optimization)</string>
+
+    <string name="log_title">Log</string>
+    <string name="log_copy">Copy log</string>
+    <string name="log_clear">Clear</string>
+    <string name="log_empty">The log is empty</string>
+
+    <string name="notif_channel">Proxy status</string>
+    <string name="notif_starting">Starting…</string>
+    <string name="notif_running">Proxy is running on port %1$d</string>
+    <string name="notif_stop">Stop</string>
+    <string name="log_starting">Starting proxy…</string>
+    <string name="log_start_failed">Start failed: %1$s</string>
+
+    <string name="s_group_connection">Connection</string>
+    <string name="s_port">Port (1024–65535)</string>
+    <string name="s_lan">Allow connections from the local network</string>
+    <string name="s_lan_desc">Off: only this phone can use the proxy (127.0.0.1). On: listens on 0.0.0.0, other devices on your Wi-Fi can connect.</string>
+    <string name="s_secret">Secret (32 hex characters)</string>
+    <string name="s_secret_new">Generate new secret</string>
+    <string name="s_secret_desc">After changing the secret, add the proxy to Telegram again using the new link.</string>
+
+    <string name="s_group_routing">Routing</string>
+    <string name="s_dc">DC → IP (WebSocket targets)</string>
+    <string name="s_dc_desc">One entry per line, format DC:IP. If photos or videos do not load, keep only 4:149.154.167.220, or clear the field completely.</string>
+    <string name="s_dc_reset">Reset to defaults</string>
+
+    <string name="s_group_fallback">Fallback</string>
+    <string name="s_cf">Cloudflare fallback</string>
+    <string name="s_cf_desc">If a direct WebSocket does not work, route the (still end-to-end encrypted) traffic through a Cloudflare-proxied domain.</string>
+    <string name="s_cf_domains">Your own Cloudflare domains</string>
+    <string name="s_cf_domains_desc">Separated by spaces, commas or new lines. Empty = built-in list.</string>
+    <string name="s_cf_refresh">Update the built-in domain list from GitHub</string>
+    <string name="s_tcp">Direct TCP fallback</string>
+    <string name="s_tcp_desc">Last resort: connect straight to the Telegram datacenter (works only where it is not blocked).</string>
+
+    <string name="s_group_app">App</string>
+    <string name="s_autostart">Start on device boot</string>
+    <string name="s_wakelock">Keep the CPU awake (wake lock)</string>
+    <string name="s_wakelock_desc">Improves reliability with the screen off but uses more battery.</string>
+    <string name="s_verbose">Verbose log</string>
+    <string name="s_save">Save</string>
+    <string name="saved">Saved</string>
+    <string name="saved_restarted">Saved, proxy restarted</string>
+    <string name="err_port">Enter a port from 1024 to 65535</string>
+    <string name="err_secret">The secret must be exactly 32 hex characters (0-9, a-f)</string>
+    <string name="err_dc">Invalid entry: %1$s (expected DC:IP)</string>
+</resources>

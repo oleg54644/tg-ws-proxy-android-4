@@ -1,0 +1,49 @@
+plugins {
+    id 'com.android.application'
+}
+
+// Optional stable release signing (set by the GitHub workflow when secrets are present).
+// Without it the release APK is signed with the auto-generated debug key (installable, but
+// every CI build has a different signature, so updating over an old install needs an uninstall).
+def releaseKeystore = System.getenv("KEYSTORE_FILE")
+
+android {
+    namespace 'io.github.tgwsproxy'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'io.github.tgwsproxy'
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName '1.0.0'
+    }
+
+    signingConfigs {
+        if (releaseKeystore) {
+            release {
+                storeFile file(releaseKeystore)
+                storePassword System.getenv("KEYSTORE_PASSWORD")
+                keyAlias System.getenv("KEY_ALIAS")
+                keyPassword System.getenv("KEY_PASSWORD")
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig releaseKeystore ? signingConfigs.release : signingConfigs.debug
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+}

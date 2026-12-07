@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TG WS Proxy</string>
+    <string name="settings">Настройки</string>
+
+    <string name="status_running">Работает — %1$s:%2$d</string>
+    <string name="status_stopped">Остановлен</string>
+    <string name="btn_start">Запустить</string>
+    <string name="btn_stop">Остановить</string>
+    <string name="start_error">Не удалось запустить: %1$s</string>
+
+    <string name="link_title">Ссылка для Telegram</string>
+    <string name="btn_open_tg">Открыть в Telegram</string>
+    <string name="btn_copy">Копировать ссылку</string>
+    <string name="copied">Скопировано</string>
+    <string name="tg_not_found">Telegram не установлен</string>
+    <string name="start_first">Сначала запустите прокси, затем подтвердите подключение в Telegram</string>
+    <string name="manual_hint">Вручную: Telegram → Настройки → Данные и память → Настройки прокси → Добавить прокси → MTProto. Сервер 127.0.0.1, порт и secret из ссылки выше (всё после secret=).</string>
+    <string name="lan_hint">Для других устройств в сети: сервер %1$s, порт %2$d, secret dd%3$s</string>
+
+    <string name="battery_btn">Разрешить работу в фоне (отключить оптимизацию батареи)</string>
+
+    <string name="log_title">Журнал</string>
+    <string name="log_copy">Копировать журнал</string>
+    <string name="log_clear">Очистить</string>
+    <string name="log_empty">Журнал пуст</string>
+
+    <string name="notif_channel">Состояние прокси</string>
+    <string name="notif_starting">Запуск…</string>
+    <string name="notif_running">Прокси работает на порту %1$d</string>
+    <string name="notif_stop">Остановить</string>
+    <string name="log_starting">Запуск прокси…</string>
+    <string name="log_start_failed">Ошибка запуска: %1$s</string>
+
+    <string name="s_group_connection">Подключение</string>
+    <string name="s_port">Порт (1024–65535)</string>
+    <string name="s_lan">Разрешить подключения из локальной сети</string>
+    <string name="s_lan_desc">Выключено: прокси доступен только на этом телефоне (127.0.0.1). Включено: слушает 0.0.0.0, подключаться смогут другие устройства в вашей Wi-Fi сети.</string>
+    <string name="s_secret">Secret (32 hex-символа)</string>
+    <string name="s_secret_new">Сгенерировать новый secret</string>
+    <string name="s_secret_desc">После смены secret добавьте прокси в Telegram заново по новой ссылке.</string>
+
+    <string name="s_group_routing">Маршрутизация</string>
+    <string name="s_dc">DC → IP (адреса для WebSocket)</string>
+    <string name="s_dc_desc">По одной записи на строку, формат DC:IP. Если не грузятся фото и видео — оставьте только 4:149.154.167.220 или полностью очистите поле.</string>
+    <string name="s_dc_reset">Сбросить по умолчанию</string>
+
+    <string name="s_group_fallback">Резервные каналы</string>
+    <string name="s_cf">Резерв через Cloudflare</string>
+    <string name="s_cf_desc">Если прямой WebSocket не работает, трафик (он по-прежнему зашифрован сквозным шифрованием Telegram) пойдёт через домен за Cloudflare.</string>
+    <string name="s_cf_domains">Свои домены Cloudflare</string>
+    <string name="s_cf_domains_desc">Через пробел, запятую или с новой строки. Пусто = встроенный список.</string>
+    <string name="s_cf_refresh">Обновлять встроенный список доменов с GitHub</string>
+    <string name="s_tcp">Резерв: прямой TCP</string>
+    <string name="s_tcp_desc">Крайний вариант: прямое соединение с дата-центром Telegram (работает только там, где оно не заблокировано).</string>
+
+    <string name="s_group_app">Приложение</string>
+    <string name="s_autostart">Запускать при включении устройства</string>
+    <string name="s_wakelock">Не давать процессору засыпать (wake lock)</string>
+    <string name="s_wakelock_desc">Повышает надёжность при выключенном экране, но расходует больше заряда.</string>
+    <string name="s_verbose">Подробный журнал</string>
+    <string name="s_save">Сохранить</string>
+    <string name="saved">Сохранено</string>
+    <string name="saved_restarted">Сохранено, прокси перезапущен</string>
+    <string name="err_port">Введите порт от 1024 до 65535</string>
+    <string name="err_secret">Secret должен состоять ровно из 32 hex-символов (0-9, a-f)</string>
+    <string name="err_dc">Неверная запись: %1$s (нужен формат DC:IP)</string>
+</resources>
